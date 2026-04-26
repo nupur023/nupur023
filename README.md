@@ -1,6 +1,6 @@
 # 💫 About Me:
-Hii, I'm Nupur Patel 
-Code. Build. Learn. Repeat. | MERN Stack Developer
+Hii, I'm Nupur Patel. 
+ Code. Build. Learn. Repeat. | MERN Stack Developer
 
 
 ## 🌐 Socials:
